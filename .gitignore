@@ -1,0 +1,9 @@
+# секреты — никогда не загружать
+.env
+# локальные данные и окружение
+bot_data.json
+bot_data.tmp
+venv/
+__pycache__/
+*.pyc
+.DS_Store
